@@ -1,0 +1,16 @@
+doctype html
+html
+
+    head
+        h1 #{title}
+
+    .custom-object-list
+        if data && data.length
+            h2 Pet Records:
+            body
+                each item in data
+                    
+                    h2 Name: #{item.properties.name}
+                    p Age: #{item.properties.age}
+                    p Pet type: #{item.properties.pet_type}
+
